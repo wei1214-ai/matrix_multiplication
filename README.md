@@ -9,8 +9,8 @@ A collection of C++ matrix multiplication benchmarks and OpenMP parallelization 
 | `matmul_4openmp_strategies/` | Four OpenMP strategies: static, dynamic, 2D cache-blocked tiled, and 2D cache-tiled tasking |
 | `matmul_openmp_tasked/` | Asynchronous 2D cache-tiled tasking with SIMD |
 | `matrix_multiplication_sequentialcode/` | Sequential (single-thread) baseline |
-| `matmul_dynamic_chunk_sweep/` | Parameterized dynamic scheduling chunk-size sweep (8, 16, 256) |
-| `bench_matmul_tiled_block/` | Templated tiled-block benchmark across BLOCK = 64, 128, 256 |
+| `dynamic_chunk/` | Parameterized dynamic scheduling chunk-size sweep (8, 16, 256) |
+| `tiled_block/` | Templated tiled-block benchmark across BLOCK = 64, 128, 256 |
 | `sequential_thread_scaling/` | Sequential baseline run across thread counts 1–12 |
 
 ## Build
