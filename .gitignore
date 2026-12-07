@@ -1,0 +1,22 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.dll
+*.exp
+*.lib
+*.exe.stackdump
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+*.suo
+*.ncb
+
+# OS
+Thumbs.db
+.DS_Store
